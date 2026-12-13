@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://steele-jones.com.ar/sitemap.xml

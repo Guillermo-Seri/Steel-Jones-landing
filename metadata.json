@@ -1,0 +1,6 @@
+{
+  "name": "Steel & Jones — Camperas y Sombreros a Medida",
+  "description": "Taller artesanal de camperas de cuero y sombreros fedora hechos a medida, inspirados en la estética clásica de aventura, con prueba Toile global y envíos a más de 40 países.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
